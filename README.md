@@ -1,6 +1,6 @@
 <div align="left">
 
-Assalamu Alaikum। I'm,
+Assalamu Alaikum. I'm,
 ### Abdullah Al Maksud
 
 <!-- <picture>
