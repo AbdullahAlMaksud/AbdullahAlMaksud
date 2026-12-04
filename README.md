@@ -1,4 +1,4 @@
-<div align="center">
+<div align="left">
 
 Assalamu Alaikum। I'm,
 ### Abdullah Al Maksud
